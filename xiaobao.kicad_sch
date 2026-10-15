@@ -756,7 +756,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "Unpolarized capacitor, small symbol"
+			(property "Description" "Capacitor"
 				(at 0 0 0)
 				(effects
 					(font
@@ -849,32 +849,30 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "LED:WS2812B-2020"
+		(symbol "LED:WS2812B"
 			(pin_names
 				(offset 0.254)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
-			(property "Reference" "D"
-				(at 5.08 5.715 0)
+			(property "Reference" "D1"
+				(at 11.43 6.4202 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right bottom)
 				)
 			)
-			(property "Value" "WS2812B-2020"
-				(at 1.27 -5.715 0)
+			(property "Value" "WS2812B"
+				(at 11.43 3.8802 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
 				)
 			)
-			(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+			(property "Footprint" "xiao:1010 RGB WS2812B"
 				(at 1.27 -7.62 0)
 				(effects
 					(font
@@ -884,7 +882,7 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+			(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
 				(at 2.54 -9.525 0)
 				(effects
 					(font
@@ -894,7 +892,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+			(property "Description" "RGB LED with integrated controller"
 				(at 0 0 0)
 				(effects
 					(font
@@ -903,7 +901,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_keywords" "RGB LED NeoPixel Nano addressable"
+			(property "ki_keywords" "RGB LED NeoPixel addressable"
 				(at 0 0 0)
 				(effects
 					(font
@@ -912,7 +910,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_fp_filters" "LED*WS2812*-2020_PLCC4*"
+			(property "ki_fp_filters" "LED*WS2812*PLCC*5.0x5.0mm*P3.2mm*"
 				(at 0 0 0)
 				(effects
 					(font
@@ -921,7 +919,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "WS2812B-2020_0_0"
+			(symbol "WS2812B_0_0"
 				(text "RGB"
 					(at 2.286 -4.191 0)
 					(effects
@@ -931,7 +929,7 @@
 					)
 				)
 			)
-			(symbol "WS2812B-2020_0_1"
+			(symbol "WS2812B_0_1"
 				(polyline
 					(pts
 						(xy 1.27 -2.54) (xy 1.778 -2.54)
@@ -1028,7 +1026,7 @@
 					)
 				)
 			)
-			(symbol "WS2812B-2020_1_1"
+			(symbol "WS2812B_1_1"
 				(pin input line
 					(at -7.62 0 0)
 					(length 2.54)
@@ -1039,7 +1037,7 @@
 							)
 						)
 					)
-					(number "3"
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1057,7 +1055,7 @@
 							)
 						)
 					)
-					(number "4"
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1075,7 +1073,7 @@
 							)
 						)
 					)
-					(number "2"
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1490,34 +1488,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "SMD CAP Ceramic 10uF-6.3V-20%-X5R;0402"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Manufacturer" "YAGEO"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "MPN" "CC0402MRX5R5BB106"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "SKU" "302010053"
+			(property "Description" "Capacitor"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1532,35 +1503,10 @@
 					(font
 						(size 1.27 1.27)
 					)
-				)
-			)
-			(property "Part Type" "Ceramic"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
 					(hide yes)
 				)
 			)
 			(property "Voltage Rating" "6.3V,X5R"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Status" "ST"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Temperature" "-55°C to 85°C"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1703,34 +1649,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "SMD CAP Ceramic 100nF-10V-10%-X5R;0201"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Manufacturer" "YAGEO"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "MPN" "CC0201KRX5R6BB104"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "SKU" "302010271"
+			(property "Description" "Capacitor"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1745,35 +1664,10 @@
 					(font
 						(size 1.27 1.27)
 					)
-				)
-			)
-			(property "Part Type" "Ceramic"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
 					(hide yes)
 				)
 			)
 			(property "Voltage Rating" "10V,X5R"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Status" "ODYSSEY-i.MX8M"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Temperature" "-55°C to 85°C"
 				(at 0 0 0)
 				(effects
 					(font
@@ -4451,7 +4345,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "SMD RES 100R-±1%-1/20W;0201"
+			(property "Description" "Resistor"
 				(at 0 0 0)
 				(effects
 					(font
@@ -4460,78 +4354,7 @@
 					(hide yes)
 				)
 			)
-			(property "Manufacturer" "YAGEO"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "MPN" "RC0201FR-07100RL"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "SKU" "301010524"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Resistance" "100R"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Tolerance" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Part Type" "RES"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Power Rating" "1%"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Status" "BeagleBone AI TDA4VM"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Temperature" "-55°C to 125°C"
+			(property "Tolerance" "1%"
 				(at 0 0 0)
 				(effects
 					(font
@@ -4634,7 +4457,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "SMD RES 2.2K-1%-1/20W;0201"
+			(property "Description" "Resistor"
 				(at 0 0 0)
 				(effects
 					(font
@@ -4643,78 +4466,7 @@
 					(hide yes)
 				)
 			)
-			(property "Manufacturer" "YAGEO"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "MPN" "RC0201FR-072K2L"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "SKU" "301010753"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Resistance" "2.2K"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Tolerance" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Part Type" "RES"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Power Rating" "1%"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Status" "BeagleBone AI TDA4VM"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Temperature" "-55°C to 125°C"
+			(property "Tolerance" "1%"
 				(at 0 0 0)
 				(effects
 					(font
@@ -4817,7 +4569,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "SMD RES 5.1K-1%-1/20W;0201"
+			(property "Description" "Resistor"
 				(at 0 0 0)
 				(effects
 					(font
@@ -4826,78 +4578,7 @@
 					(hide yes)
 				)
 			)
-			(property "Manufacturer" "YAGEO"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "MPN" "RC0201FR-075K1L"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "SKU" "301010885"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Resistance" "5.1K"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Tolerance" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Part Type" "RES"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Power Rating" "1%"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Status" "XIAO"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Temperature" "-55°C to 125°C"
+			(property "Tolerance" "1%"
 				(at 0 0 0)
 				(effects
 					(font
@@ -5000,7 +4681,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "SMD RES 249K-1%-1/20W;0201"
+			(property "Description" "Resistor"
 				(at 0 0 0)
 				(effects
 					(font
@@ -5009,78 +4690,7 @@
 					(hide yes)
 				)
 			)
-			(property "Manufacturer" "YAGEO"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "MPN" "RC0201FR-07249KL"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "SKU" "301013554"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Resistance" "249K"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Tolerance" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Part Type" "RES"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Power Rating" "1%"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Status" "XIAO"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Temperature" "-55°C to 125°C"
+			(property "Tolerance" "1%"
 				(at 0 0 0)
 				(effects
 					(font
@@ -5184,34 +4794,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "SMD CAP Ceramic 1nF-16V-10%-X7R;0201"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Manufacturer" "YAGEO"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "MPN" "CC0201KRX7R7BB102"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "SKU" "302010389"
+			(property "Description" "Capacitor"
 				(at 0 0 0)
 				(effects
 					(font
@@ -5226,35 +4809,10 @@
 					(font
 						(size 1.27 1.27)
 					)
-				)
-			)
-			(property "Part Type" "Ceramic"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
 					(hide yes)
 				)
 			)
 			(property "Voltage Rating" "16V,X7R"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Status" "BeagleBone AI TDA4VM"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Temperature" "-55°C to 125°C"
 				(at 0 0 0)
 				(effects
 					(font
@@ -5406,34 +4964,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "SMD CAP Ceramic 1uF-10V-20%-X5R;0201"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Manufacturer" "muRata"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "MPN" "GRM033R61A105ME44D"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "SKU" "302010730"
+			(property "Description" "Capacitor"
 				(at 0 0 0)
 				(effects
 					(font
@@ -5448,35 +4979,10 @@
 					(font
 						(size 1.27 1.27)
 					)
-				)
-			)
-			(property "Part Type" "Ceramic"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
 					(hide yes)
 				)
 			)
 			(property "Voltage Rating" "10V,X5R"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Status" "XIAO RP2350"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Temperature" "-55°C to 85°C"
 				(at 0 0 0)
 				(effects
 					(font
@@ -6302,7 +5808,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "SMD RES 470K-1%-1/20W;0201"
+			(property "Description" "Resistor"
 				(at 0 0 0)
 				(effects
 					(font
@@ -6311,78 +5817,7 @@
 					(hide yes)
 				)
 			)
-			(property "Manufacturer" "YAGEO"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "MPN" "RC0201FR-07470KL"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "SKU" "301010764"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Resistance" "470K"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Tolerance" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Part Type" "RES"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Power Rating" "1%"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Status" "XIAO RP2350"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Temperature" "-55°C to 125°C"
+			(property "Tolerance" "1%"
 				(at 0 0 0)
 				(effects
 					(font
@@ -6494,7 +5929,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "SMD RES 150K-1%-1/20W;0201"
+			(property "Description" "Resistor"
 				(at 0 0 0)
 				(effects
 					(font
@@ -6503,78 +5938,7 @@
 					(hide yes)
 				)
 			)
-			(property "Manufacturer" "YAGEO"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "MPN" "RC0201FR-07150KL"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "SKU" "RC0201FR-07150KL"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Resistance" "150K"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Tolerance" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Part Type" "RES"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Power Rating" "1%"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Status" "XIAO RP2350"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Temperature" "-55°C to 125°C"
+			(property "Tolerance" "1%"
 				(at 0 0 0)
 				(effects
 					(font
@@ -15334,7 +14698,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "Capacitor (Semiconductor SIM Model)"
+			(property "Description" "Capacitor"
 				(at 0 0 0)
 				(effects
 					(font
@@ -16440,6 +15804,15 @@
 					(hide yes)
 				)
 			)
+			(property "Tolerance" "1%"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
 			(property "ki_fp_filters" "*B_RES0201*"
 				(at 0 0 0)
 				(effects
@@ -16549,6 +15922,15 @@
 					(hide yes)
 				)
 			)
+			(property "Tolerance" "1%"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
 			(property "ki_fp_filters" "*B_RES0201*"
 				(at 0 0 0)
 				(effects
@@ -16650,6 +16032,15 @@
 				)
 			)
 			(property "Description" "Resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Tolerance" "1%"
 				(at 0 0 0)
 				(effects
 					(font
@@ -16996,7 +16387,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "Capacitor (Semiconductor SIM Model)"
+			(property "Description" "Capacitor"
 				(at 0 0 0)
 				(effects
 					(font
@@ -17115,7 +16506,7 @@
 		)
 		(uuid "02eb19c0-5b06-42b6-b057-32f3afce9f06")
 	)
-	(text "External regulator needed for full frequency operation\nThermal dissipation is too high using LDO alone\nSet to 0.85 V using a 12.1k resistor"
+	(text "External regulator needed for full frequency operation\nThermal dissipation is too high using LDO alone\nSet to 0.90 V using a 15.4k resistor"
 		(exclude_from_sim no)
 		(at 247.777 152.4 0)
 		(effects
@@ -20082,7 +19473,7 @@
 	)
 	(wire
 		(pts
-			(xy 307.34 114.3) (xy 326.39 114.3)
+			(xy 316.23 114.3) (xy 326.39 114.3)
 		)
 		(stroke
 			(width 0)
@@ -21390,16 +20781,6 @@
 		)
 		(uuid "5dba40ae-e92d-4423-96c0-98838eda02d8")
 	)
-	(label "PA1{slash}WS2812B_LED"
-		(at 63.5 62.23 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "608c4d77-bb62-4c17-80fe-c398627d47be")
-	)
 	(label "PB14"
 		(at 129.54 68.58 0)
 		(effects
@@ -21440,16 +20821,6 @@
 		)
 		(uuid "692b52b0-bc7e-4bbc-b0f7-72fb0d7985b4")
 	)
-	(label "PB2{slash}LED"
-		(at 33.02 78.74 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "6b040d5f-6da4-47b6-98f4-264b79637092")
-	)
 	(label "PC1"
 		(at 325.12 41.91 0)
 		(effects
@@ -21459,6 +20830,16 @@
 			(justify left bottom)
 		)
 		(uuid "6c34f627-de15-4389-ab15-b92977c17fe9")
+	)
+	(label "PB2{slash}WS2812B_LED"
+		(at 63.5 62.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "76b9962c-94fa-40be-bf6b-ad71489ec132")
 	)
 	(label "PC8"
 		(at 129.54 83.82 0)
@@ -21610,6 +20991,16 @@
 		)
 		(uuid "b66ca1a6-23e7-47c3-81a8-754e45c005df")
 	)
+	(label "PA1{slash}LED"
+		(at 33.02 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b6dbf8b8-92e3-4c0f-9a44-b0b058794696")
+	)
 	(label "USBCONN_P"
 		(at 156.21 107.95 0)
 		(effects
@@ -21690,7 +21081,7 @@
 		)
 		(uuid "d2a8c31a-64a8-4bc1-94c4-092997c5c26e")
 	)
-	(label "PB2{slash}LED"
+	(label "PB2{slash}WS2812B_LED"
 		(at 304.8 153.67 0)
 		(effects
 			(font
@@ -21720,8 +21111,8 @@
 		)
 		(uuid "d57d93dd-b6d8-45de-9274-7d90fb8a8d76")
 	)
-	(label "PA1{slash}WS2812B_LED"
-		(at 307.34 114.3 0)
+	(label "PA1{slash}LED"
+		(at 316.23 114.3 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22248,7 +21639,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "10k, 1%"
+		(property "Value" "10k"
 			(at 283.972 49.276 0)
 			(effects
 				(font
@@ -22284,109 +21675,8 @@
 				(hide yes)
 			)
 		)
-		(property "MYPN" "R-103-1P-1_16W-0402"
-			(at 282.448 41.402 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MPN" "ANY"
-			(at 282.448 41.402 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C106225"
-			(at 283.972 67.056 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CODE_IPC" ""
-			(at 285.75 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "CODE_JEDEC" ""
-			(at 285.75 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "CODE_JEITA" ""
-			(at 285.75 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Field8" ""
-			(at 285.75 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "HIGH-RELIABILITY" ""
-			(at 285.75 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PARTNUMBER" ""
-			(at 285.75 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Vendor" ""
-			(at 285.75 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 285.75 44.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 285.75 44.45 0)
+		(property "Tolerance" "1%"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22735,7 +22025,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "SMD CAP Ceramic 1uF-10V-20%-X5R;0201"
+		(property "Description" "Capacitor"
 			(at 31.75 255.27 0)
 			(effects
 				(font
@@ -22744,7 +22034,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "muRata"
+		(property "Dielectric" "X5R"
 			(at 31.75 255.27 0)
 			(effects
 				(font
@@ -22753,84 +22043,14 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "GRM033R61A105ME44D"
-			(at 31.75 255.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SKU" "302010730"
-			(at 31.75 255.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Dielectric" ""
-			(at 31.75 255.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Type" "Ceramic"
-			(at 31.75 255.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Voltage Rating" "10V,X5R"
+		(property "Voltage Rating" "10V"
 			(at 34.29 257.8099 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 				(justify left)
-			)
-		)
-		(property "Status" "XIAO RP2350"
-			(at 31.75 255.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Temperature" "-55°C to 85°C"
-			(at 31.75 255.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 31.75 255.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 31.75 255.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -22932,7 +22152,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "470K"
+		(property "Value" "470k"
 			(at 176.53 261.6199 90)
 			(effects
 				(font
@@ -22959,7 +22179,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "SMD RES 470K-1%-1/20W;0201"
+		(property "Description" "Resistor"
 			(at 175.26 261.62 0)
 			(effects
 				(font
@@ -22968,98 +22188,8 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Tolerance" "1%"
 			(at 175.26 261.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "RC0201FR-07470KL"
-			(at 175.26 261.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SKU" "301010764"
-			(at 175.26 261.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Resistance" "470K"
-			(at 175.26 261.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Tolerance" ""
-			(at 175.26 261.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Part Type" "RES"
-			(at 175.26 261.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Power Rating" "1%"
-			(at 176.53 264.1599 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Status" "XIAO RP2350"
-			(at 175.26 261.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Temperature" "-55°C to 125°C"
-			(at 175.26 261.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 175.26 261.62 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 175.26 261.62 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23669,7 +22799,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Capacitor"
 			(at 284.48 179.07 0)
 			(effects
 				(font
@@ -23678,7 +22808,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Dielectric" "X5R"
 			(at 284.48 179.07 0)
 			(effects
 				(font
@@ -23687,84 +22817,14 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CC0402MRX5R6BB106"
-			(at 284.48 179.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SKU" "302010519"
-			(at 284.48 179.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Dielectric" ""
-			(at 284.48 179.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Type" "Ceramic"
-			(at 284.48 179.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Voltage Rating" "10V,X5R"
+		(property "Voltage Rating" "10V"
 			(at 286.385 180.9751 0)
 			(effects
 				(font
 					(size 1 1)
 				)
+				(hide yes)
 				(justify left)
-			)
-		)
-		(property "Status" "ST"
-			(at 284.48 179.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Temperature" "-55°C to 85°C"
-			(at 284.48 179.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 284.48 179.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 284.48 179.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -23800,7 +22860,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "0.1uF, 10V, X5R"
+		(property "Value" "100nF"
 			(at 347.98 245.11 90)
 			(effects
 				(font
@@ -23827,7 +22887,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Capacitor (Semiconductor SIM Model)"
+		(property "Description" "Capacitor"
 			(at 353.06 234.95 0)
 			(effects
 				(font
@@ -23836,38 +22896,8 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CL05B104KO5NNNC"
-			(at 348.234 231.902 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MYPN" "C-104-16-X7R-0402"
-			(at 348.234 231.902 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C76934"
-			(at 352.806 257.556 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CODE_IPC" ""
-			(at 353.06 234.95 0)
+		(property "Voltage Rating" "10V"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23875,70 +22905,8 @@
 				(hide yes)
 			)
 		)
-		(property "CODE_JEDEC" ""
-			(at 353.06 234.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "CODE_JEITA" ""
-			(at 353.06 234.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Field8" ""
-			(at 353.06 234.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "HIGH-RELIABILITY" ""
-			(at 353.06 234.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PARTNUMBER" ""
-			(at 353.06 234.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Vendor" ""
-			(at 353.06 234.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 353.06 234.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 353.06 234.95 0)
+		(property "Dielectric" "X5R"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24420,7 +23388,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "2.2uF, 6.3V, X5R"
+		(property "Value" "2.2uF"
 			(at 334.518 229.87 90)
 			(effects
 				(font
@@ -24447,7 +23415,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Capacitor (Semiconductor SIM Model)"
+		(property "Description" "Capacitor"
 			(at 341.63 234.95 0)
 			(effects
 				(font
@@ -24456,38 +23424,8 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "GRM033R60J225ME47D"
-			(at 334.01 248.849 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MYPN" "C-225-6.3-X5R-0402"
-			(at 334.01 248.849 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C76933"
-			(at 342.138 257.048 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CODE_IPC" ""
-			(at 341.63 234.95 0)
+		(property "Voltage Rating" "6.3V"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24495,70 +23433,8 @@
 				(hide yes)
 			)
 		)
-		(property "CODE_JEDEC" ""
-			(at 341.63 234.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "CODE_JEITA" ""
-			(at 341.63 234.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Field8" ""
-			(at 341.63 234.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "HIGH-RELIABILITY" ""
-			(at 341.63 234.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PARTNUMBER" ""
-			(at 341.63 234.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Vendor" ""
-			(at 341.63 234.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 341.63 234.95 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 341.63 234.95 90)
+		(property "Dielectric" "X5R"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24692,7 +23568,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "SMD CAP Ceramic 1uF-10V-20%-X5R;0201"
+		(property "Description" "Capacitor"
 			(at 165.1 260.35 0)
 			(effects
 				(font
@@ -24701,7 +23577,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "muRata"
+		(property "Dielectric" "X5R"
 			(at 165.1 260.35 0)
 			(effects
 				(font
@@ -24710,84 +23586,14 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "GRM033R61A105ME44D"
-			(at 165.1 260.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SKU" "302010730"
-			(at 165.1 260.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Dielectric" ""
-			(at 165.1 260.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Type" "Ceramic"
-			(at 165.1 260.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Voltage Rating" "10V,X5R"
+		(property "Voltage Rating" "10V"
 			(at 167.64 262.8899 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 				(justify left)
-			)
-		)
-		(property "Status" "XIAO RP2350"
-			(at 165.1 260.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Temperature" "-55°C to 85°C"
-			(at 165.1 260.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 165.1 260.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 165.1 260.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -25244,7 +24050,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "0.1uF, 10V, X5R"
+		(property "Value" "100nF"
 			(at 273.05 64.77 90)
 			(effects
 				(font
@@ -25271,7 +24077,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Capacitor (Semiconductor SIM Model)"
+		(property "Description" "Capacitor"
 			(at 278.13 54.61 0)
 			(effects
 				(font
@@ -25280,38 +24086,8 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CL05B104KO5NNNC"
-			(at 273.304 51.562 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MYPN" "C-104-16-X7R-0402"
-			(at 273.304 51.562 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C76934"
-			(at 277.876 77.216 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CODE_IPC" ""
-			(at 278.13 54.61 0)
+		(property "Voltage Rating" "10V"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25319,70 +24095,8 @@
 				(hide yes)
 			)
 		)
-		(property "CODE_JEDEC" ""
-			(at 278.13 54.61 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "CODE_JEITA" ""
-			(at 278.13 54.61 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Field8" ""
-			(at 278.13 54.61 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "HIGH-RELIABILITY" ""
-			(at 278.13 54.61 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PARTNUMBER" ""
-			(at 278.13 54.61 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Vendor" ""
-			(at 278.13 54.61 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 278.13 54.61 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 278.13 54.61 0)
+		(property "Dielectric" "X5R"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25707,7 +24421,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100R"
+		(property "Value" "100"
 			(at 255.905 247.65 90)
 			(effects
 				(font
@@ -25734,7 +24448,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 257.81 246.38 0)
 			(effects
 				(font
@@ -25743,98 +24457,8 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Tolerance" "1%"
 			(at 257.81 246.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "RC0201FR-07100RL"
-			(at 257.81 246.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SKU" "301010524"
-			(at 257.81 246.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Resistance" "100R"
-			(at 257.81 246.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Tolerance" ""
-			(at 257.81 246.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Part Type" "RES"
-			(at 257.81 246.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Power Rating" "1%"
-			(at 260.985 246.38 90)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify right)
-			)
-		)
-		(property "Status" "BeagleBone AI TDA4VM"
-			(at 257.81 246.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Temperature" "-55°C to 125°C"
-			(at 257.81 246.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 257.81 246.38 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 257.81 246.38 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26090,7 +24714,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "0.1uF, 10V, X5R"
+		(property "Value" "100nF"
 			(at 345.44 213.36 90)
 			(effects
 				(font
@@ -26117,7 +24741,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Capacitor (Semiconductor SIM Model)"
+		(property "Description" "Capacitor"
 			(at 350.52 203.2 0)
 			(effects
 				(font
@@ -26126,38 +24750,8 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CL05B104KO5NNNC"
-			(at 345.694 200.152 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MYPN" "C-104-16-X7R-0402"
-			(at 345.694 200.152 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C76934"
-			(at 350.266 225.806 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CODE_IPC" ""
-			(at 350.52 203.2 0)
+		(property "Voltage Rating" "10V"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26165,70 +24759,8 @@
 				(hide yes)
 			)
 		)
-		(property "CODE_JEDEC" ""
-			(at 350.52 203.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "CODE_JEITA" ""
-			(at 350.52 203.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Field8" ""
-			(at 350.52 203.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "HIGH-RELIABILITY" ""
-			(at 350.52 203.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PARTNUMBER" ""
-			(at 350.52 203.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Vendor" ""
-			(at 350.52 203.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 350.52 203.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 350.52 203.2 0)
+		(property "Dielectric" "X5R"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26334,7 +24866,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "0.1uF, 10V, X5R"
+		(property "Value" "100nF"
 			(at 335.28 213.36 90)
 			(effects
 				(font
@@ -26361,7 +24893,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Capacitor (Semiconductor SIM Model)"
+		(property "Description" "Capacitor"
 			(at 340.36 203.2 0)
 			(effects
 				(font
@@ -26370,38 +24902,8 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CL05B104KO5NNNC"
-			(at 335.534 200.152 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MYPN" "C-104-16-X7R-0402"
-			(at 335.534 200.152 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C76934"
-			(at 340.106 225.806 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CODE_IPC" ""
-			(at 340.36 203.2 0)
+		(property "Voltage Rating" "10V"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26409,70 +24911,8 @@
 				(hide yes)
 			)
 		)
-		(property "CODE_JEDEC" ""
-			(at 340.36 203.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "CODE_JEITA" ""
-			(at 340.36 203.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Field8" ""
-			(at 340.36 203.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "HIGH-RELIABILITY" ""
-			(at 340.36 203.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PARTNUMBER" ""
-			(at 340.36 203.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Vendor" ""
-			(at 340.36 203.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 340.36 203.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 340.36 203.2 0)
+		(property "Dielectric" "X5R"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26496,6 +24936,82 @@
 		)
 	)
 	(symbol
+		(lib_id "LED:WS2812B")
+		(at 92.71 62.23 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "58913803-6072-45a5-b9a8-2b7087690640")
+		(property "Reference" "D1"
+			(at 104.14 55.8098 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 104.14 58.3498 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "xiao:1010 RGB WS2812B"
+			(at 93.98 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+			(at 95.25 71.755 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller"
+			(at 92.71 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "1269cac2-eecb-45cf-b698-22ec82bab007")
+		)
+		(pin "1"
+			(uuid "197bc9fb-68ca-4e86-9d6f-4eb1b4467dc4")
+		)
+		(pin "4"
+			(uuid "a4f48191-0b21-47b6-bdf6-2372526116c2")
+		)
+		(pin "2"
+			(uuid "63a714f1-d510-4a0c-bfa4-37b387a524f4")
+		)
+		(instances
+			(project ""
+				(path "/30b97054-956f-4926-8f71-e9554821c3b2"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power-altium-import:root_1_Res1")
 		(at 105.41 124.46 0)
 		(unit 1)
@@ -26513,7 +25029,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "5.1k, 1%"
+		(property "Value" "5.1k"
 			(at 108.712 124.206 0)
 			(effects
 				(font
@@ -26549,109 +25065,8 @@
 				(hide yes)
 			)
 		)
-		(property "MYPN" "R-512-1P-1_16W-0402"
-			(at 107.188 116.332 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MPN" "ANY"
-			(at 107.188 116.332 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C25905"
-			(at 108.712 141.986 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CODE_IPC" ""
-			(at 105.41 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "CODE_JEDEC" ""
-			(at 105.41 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "CODE_JEITA" ""
-			(at 105.41 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Field8" ""
-			(at 105.41 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "HIGH-RELIABILITY" ""
-			(at 105.41 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PARTNUMBER" ""
-			(at 105.41 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Vendor" ""
-			(at 105.41 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 105.41 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 105.41 124.46 0)
+		(property "Tolerance" "1%"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -27117,7 +25532,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "2.2uF, 6.3V, X5R"
+		(property "Value" "2.2uF"
 			(at 353.06 195.326 90)
 			(effects
 				(font
@@ -27144,7 +25559,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Capacitor (Semiconductor SIM Model)"
+		(property "Description" "Capacitor"
 			(at 360.68 203.2 0)
 			(effects
 				(font
@@ -27153,38 +25568,8 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "GRM033R60J225ME47D"
-			(at 353.06 217.099 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MYPN" "C-225-6.3-X5R-0402"
-			(at 353.06 217.099 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C76933"
-			(at 361.188 225.298 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CODE_IPC" ""
-			(at 360.68 203.2 0)
+		(property "Voltage Rating" "6.3V"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -27192,70 +25577,8 @@
 				(hide yes)
 			)
 		)
-		(property "CODE_JEDEC" ""
-			(at 360.68 203.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "CODE_JEITA" ""
-			(at 360.68 203.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Field8" ""
-			(at 360.68 203.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "HIGH-RELIABILITY" ""
-			(at 360.68 203.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PARTNUMBER" ""
-			(at 360.68 203.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Vendor" ""
-			(at 360.68 203.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 360.68 203.2 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 360.68 203.2 90)
+		(property "Dielectric" "X5R"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -27767,7 +26090,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Capacitor"
 			(at 213.36 179.07 0)
 			(effects
 				(font
@@ -27776,7 +26099,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Dielectric" "X5R"
 			(at 213.36 179.07 0)
 			(effects
 				(font
@@ -27785,84 +26108,14 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CC0402MRX5R6BB106"
-			(at 213.36 179.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SKU" "302010519"
-			(at 213.36 179.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Dielectric" ""
-			(at 213.36 179.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Type" "Ceramic"
-			(at 213.36 179.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Voltage Rating" "10V,X5R"
+		(property "Voltage Rating" "10V"
 			(at 215.265 180.9751 0)
 			(effects
 				(font
 					(size 1 1)
 				)
+				(hide yes)
 				(justify left)
-			)
-		)
-		(property "Status" "ST"
-			(at 213.36 179.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Temperature" "-55°C to 85°C"
-			(at 213.36 179.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 213.36 179.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 213.36 179.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -27898,7 +26151,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "1.0uF, 10V, X5R"
+		(property "Value" "1uF"
 			(at 356.87 229.87 90)
 			(effects
 				(font
@@ -27925,7 +26178,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Capacitor (Semiconductor SIM Model)"
+		(property "Description" "Capacitor"
 			(at 364.49 234.95 0)
 			(effects
 				(font
@@ -27934,38 +26187,8 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CL05A105KA5NQNC"
-			(at 356.87 248.849 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MYPN" "C-105-25-X5R-0402"
-			(at 356.87 248.849 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C76935"
-			(at 364.236 257.556 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CODE_IPC" ""
-			(at 364.49 234.95 0)
+		(property "Voltage Rating" "10V"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -27973,70 +26196,8 @@
 				(hide yes)
 			)
 		)
-		(property "CODE_JEDEC" ""
-			(at 364.49 234.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "CODE_JEITA" ""
-			(at 364.49 234.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Field8" ""
-			(at 364.49 234.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "HIGH-RELIABILITY" ""
-			(at 364.49 234.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PARTNUMBER" ""
-			(at 364.49 234.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Vendor" ""
-			(at 364.49 234.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 364.49 234.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 364.49 234.95 0)
+		(property "Dielectric" "X5R"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28077,7 +26238,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "2.2K"
+		(property "Value" "2.2k"
 			(at 219.075 271.1449 90)
 			(effects
 				(font
@@ -28104,7 +26265,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 217.805 271.145 0)
 			(effects
 				(font
@@ -28113,98 +26274,8 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Tolerance" "1%"
 			(at 217.805 271.145 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "RC0201FR-072K2L"
-			(at 217.805 271.145 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SKU" "301010753"
-			(at 217.805 271.145 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Resistance" "2.2K"
-			(at 217.805 271.145 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Tolerance" ""
-			(at 217.805 271.145 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Part Type" "RES"
-			(at 217.805 271.145 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Power Rating" "1%"
-			(at 219.075 273.05 90)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify right)
-			)
-		)
-		(property "Status" "BeagleBone AI TDA4VM"
-			(at 217.805 271.145 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Temperature" "-55°C to 125°C"
-			(at 217.805 271.145 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 217.805 271.145 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 217.805 271.145 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28245,7 +26316,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "12pF C0G"
+		(property "Value" "12pF"
 			(at 48.26 208.28 0)
 			(effects
 				(font
@@ -28272,7 +26343,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "Capacitor"
 			(at 57.15 207.01 0)
 			(effects
 				(font
@@ -28281,8 +26352,8 @@
 				(hide yes)
 			)
 		)
-		(property "Rating" "C0G 50V 0603"
-			(at 57.15 207.01 0)
+		(property "Voltage Rating" "50V"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28290,109 +26361,8 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CC0201JRNPO9BN120"
-			(at 50.8 220.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "MYPN" "C-120-50-C0G-0402"
-			(at 50.8 223.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C277478"
-			(at 50.8 228.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "CODE_IPC" ""
-			(at 57.15 207.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "CODE_JEDEC" ""
-			(at 57.15 207.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "CODE_JEITA" ""
-			(at 57.15 207.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Field8" ""
-			(at 57.15 207.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "HIGH-RELIABILITY" ""
-			(at 57.15 207.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PARTNUMBER" ""
-			(at 57.15 207.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Vendor" ""
-			(at 57.15 207.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 57.15 207.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 57.15 207.01 0)
+		(property "Dielectric" "C0G"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28711,7 +26681,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "2.2uF, 6.3V, X5R"
+		(property "Value" "2.2uF"
 			(at 322.58 214.376 90)
 			(effects
 				(font
@@ -28738,7 +26708,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Capacitor (Semiconductor SIM Model)"
+		(property "Description" "Capacitor"
 			(at 330.2 222.25 0)
 			(effects
 				(font
@@ -28747,38 +26717,8 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "GRM033R60J225ME47D"
-			(at 322.58 236.149 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MYPN" "C-225-6.3-X5R-0402"
-			(at 322.58 236.149 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C76933"
-			(at 330.708 244.348 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CODE_IPC" ""
-			(at 330.2 222.25 0)
+		(property "Voltage Rating" "6.3V"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28786,70 +26726,8 @@
 				(hide yes)
 			)
 		)
-		(property "CODE_JEDEC" ""
-			(at 330.2 222.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "CODE_JEITA" ""
-			(at 330.2 222.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Field8" ""
-			(at 330.2 222.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "HIGH-RELIABILITY" ""
-			(at 330.2 222.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PARTNUMBER" ""
-			(at 330.2 222.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Vendor" ""
-			(at 330.2 222.25 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 330.2 222.25 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 330.2 222.25 90)
+		(property "Dielectric" "X5R"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28954,7 +26832,7 @@
 				)
 			)
 		)
-		(property "Value" "5.1K"
+		(property "Value" "5.1k"
 			(at 88.9 259.334 90)
 			(effects
 				(font
@@ -28980,7 +26858,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 91.44 259.08 0)
 			(effects
 				(font
@@ -28989,97 +26867,8 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Tolerance" "1%"
 			(at 91.44 259.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "RC0201FR-075K1L"
-			(at 91.44 259.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SKU" "301010885"
-			(at 91.44 259.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Resistance" "5.1K"
-			(at 91.44 259.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Tolerance" ""
-			(at 91.44 259.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Part Type" "RES"
-			(at 91.44 259.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Power Rating" "1%"
-			(at 87.884 260.604 90)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Status" "XIAO"
-			(at 91.44 259.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Temperature" "-55°C to 125°C"
-			(at 91.44 259.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 91.44 259.08 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 91.44 259.08 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29186,7 +26975,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "12pF C0G"
+		(property "Value" "12pF"
 			(at 11.43 208.026 0)
 			(effects
 				(font
@@ -29213,7 +27002,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" "Capacitor"
 			(at 24.13 207.01 0)
 			(effects
 				(font
@@ -29222,8 +27011,8 @@
 				(hide yes)
 			)
 		)
-		(property "Rating" "C0G 50V 0603"
-			(at 24.13 207.01 0)
+		(property "Voltage Rating" "50V"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29231,109 +27020,8 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CC0201JRNPO9BN120"
-			(at 17.78 220.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "MYPN" "C-120-50-C0G-0402"
-			(at 17.78 223.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C277478"
-			(at 17.78 228.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "CODE_IPC" ""
-			(at 24.13 207.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "CODE_JEDEC" ""
-			(at 24.13 207.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "CODE_JEITA" ""
-			(at 24.13 207.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Field8" ""
-			(at 24.13 207.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "HIGH-RELIABILITY" ""
-			(at 24.13 207.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PARTNUMBER" ""
-			(at 24.13 207.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Vendor" ""
-			(at 24.13 207.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 24.13 207.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 24.13 207.01 0)
+		(property "Dielectric" "C0G"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29643,7 +27331,7 @@
 		(dnp no)
 		(uuid "877c4c3d-7073-4c75-a8d7-ad5ccb92fd52")
 		(property "Reference" "U5"
-			(at 81.28 162.814 0)
+			(at 83.312 163.576 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29651,8 +27339,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "SGM7222YWQ10/TR"
-			(at 81.28 165.1 0)
+		(property "Value" "EMS4000RSW"
+			(at 82.804 165.354 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29669,7 +27357,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C700326.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C49186227.pdf"
 			(at 77.47 170.18 0)
 			(effects
 				(font
@@ -29687,7 +27375,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C700326"
+		(property "LCSC" "C49186227"
 			(at 77.47 170.18 0)
 			(effects
 				(font
@@ -29750,24 +27438,6 @@
 				(hide yes)
 			)
 		)
-		(property "Sim.Device" ""
-			(at 77.47 170.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 77.47 170.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(pin "9"
 			(uuid "964d7242-fc53-4696-b474-fda654758e4f")
 		)
@@ -29799,7 +27469,7 @@
 			(uuid "856620a5-ace4-4ca2-b903-ffdadd41e911")
 		)
 		(instances
-			(project "dabao_v2"
+			(project "xiaobao"
 				(path "/30b97054-956f-4926-8f71-e9554821c3b2"
 					(reference "U5")
 					(unit 1)
@@ -29826,7 +27496,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "249K"
+		(property "Value" "249k"
 			(at 173.355 184.785 90)
 			(effects
 				(font
@@ -29853,7 +27523,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 172.085 184.785 0)
 			(effects
 				(font
@@ -29862,98 +27532,8 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Tolerance" "1%"
 			(at 172.085 184.785 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "RC0201FR-07249KL"
-			(at 172.085 184.785 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SKU" "301013554"
-			(at 172.085 184.785 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Resistance" "249K"
-			(at 172.085 184.785 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Tolerance" ""
-			(at 172.085 184.785 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Part Type" "RES"
-			(at 172.085 184.785 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Power Rating" "1%"
-			(at 173.355 187.325 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Status" "XIAO"
-			(at 172.085 184.785 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Temperature" "-55°C to 125°C"
-			(at 172.085 184.785 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 172.085 184.785 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 172.085 184.785 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30502,7 +28082,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "SMD CAP Ceramic 1nF-16V-10%-X7R;0201"
+		(property "Description" "Capacitor"
 			(at 182.88 262.89 0)
 			(effects
 				(font
@@ -30511,7 +28091,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Dielectric" "X7R"
 			(at 182.88 262.89 0)
 			(effects
 				(font
@@ -30520,84 +28100,14 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CC0201KRX7R7BB102"
-			(at 182.88 262.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SKU" "302010389"
-			(at 182.88 262.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Dielectric" ""
-			(at 182.88 262.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Type" "Ceramic"
-			(at 182.88 262.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Voltage Rating" "16V,X7R"
+		(property "Voltage Rating" "16V"
 			(at 185.42 265.4299 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 				(justify left)
-			)
-		)
-		(property "Status" "BeagleBone AI TDA4VM"
-			(at 182.88 262.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Temperature" "-55°C to 125°C"
-			(at 182.88 262.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 182.88 262.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 182.88 262.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -31467,7 +28977,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "150K"
+		(property "Value" "150k"
 			(at 43.18 255.2699 90)
 			(effects
 				(font
@@ -31476,7 +28986,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "xiao:R0201"
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
 			(at 41.91 255.27 0)
 			(effects
 				(font
@@ -31494,7 +29004,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "SMD RES 150K-1%-1/20W;0201"
+		(property "Description" "Resistor"
 			(at 41.91 255.27 0)
 			(effects
 				(font
@@ -31503,98 +29013,8 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Tolerance" "1%"
 			(at 41.91 255.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "RC0201FR-07150KL"
-			(at 41.91 255.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SKU" "RC0201FR-07150KL"
-			(at 41.91 255.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Resistance" "150K"
-			(at 41.91 255.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Tolerance" ""
-			(at 41.91 255.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Part Type" "RES"
-			(at 41.91 255.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Power Rating" "1%"
-			(at 43.18 257.8099 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Status" "XIAO RP2350"
-			(at 41.91 255.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Temperature" "-55°C to 125°C"
-			(at 41.91 255.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 41.91 255.27 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 41.91 255.27 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -32389,7 +29809,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Capacitor"
 			(at 257.81 259.08 0)
 			(effects
 				(font
@@ -32398,7 +29818,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Dielectric" "X5R"
 			(at 257.81 259.08 0)
 			(effects
 				(font
@@ -32407,84 +29827,14 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CC0201KRX5R6BB104"
-			(at 257.81 259.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SKU" "302010271"
-			(at 257.81 259.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Dielectric" ""
-			(at 257.81 259.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Type" "Ceramic"
-			(at 257.81 259.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Voltage Rating" "10V,X5R"
+		(property "Voltage Rating" "10V"
 			(at 259.08 260.985 0)
 			(effects
 				(font
 					(size 1 1)
 				)
+				(hide yes)
 				(justify left)
-			)
-		)
-		(property "Status" "ODYSSEY-i.MX8M"
-			(at 257.81 259.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Temperature" "-55°C to 85°C"
-			(at 257.81 259.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 257.81 259.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 257.81 259.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -32520,7 +29870,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "1.5k"
+		(property "Value" "330"
 			(at 28.702 63.246 0)
 			(effects
 				(font
@@ -32556,109 +29906,8 @@
 				(hide yes)
 			)
 		)
-		(property "MYPN" "R-512-1P-1_16W-0402"
-			(at 27.178 55.372 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MPN" "ANY"
-			(at 27.178 55.372 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C25905"
-			(at 28.702 81.026 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CODE_IPC" ""
-			(at 25.4 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "CODE_JEDEC" ""
-			(at 25.4 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "CODE_JEITA" ""
-			(at 25.4 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Field8" ""
-			(at 25.4 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "HIGH-RELIABILITY" ""
-			(at 25.4 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PARTNUMBER" ""
-			(at 25.4 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Vendor" ""
-			(at 25.4 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 25.4 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 25.4 63.5 0)
+		(property "Tolerance" "1%"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33046,7 +30295,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "5.1k, 1%"
+		(property "Value" "5.1k"
 			(at 104.902 146.05 90)
 			(effects
 				(font
@@ -33082,109 +30331,8 @@
 				(hide yes)
 			)
 		)
-		(property "MYPN" ""
-			(at 94.742 145.542 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MPN" "ANY"
-			(at 94.742 145.542 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C25905"
-			(at 120.396 144.018 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CODE_IPC" ""
-			(at 102.87 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "CODE_JEDEC" ""
-			(at 102.87 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "CODE_JEITA" ""
-			(at 102.87 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Field8" ""
-			(at 102.87 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "HIGH-RELIABILITY" ""
-			(at 102.87 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PARTNUMBER" ""
-			(at 102.87 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Vendor" ""
-			(at 102.87 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 102.87 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 102.87 147.32 0)
+		(property "Tolerance" "1%"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33226,7 +30374,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "12.1k"
+		(property "Value" "15.4k"
 			(at 257.81 183.515 90)
 			(effects
 				(font
@@ -33253,7 +30401,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 256.54 183.515 0)
 			(effects
 				(font
@@ -33262,98 +30410,8 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Tolerance" "1%"
 			(at 256.54 183.515 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" ""
-			(at 256.54 183.515 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SKU" ""
-			(at 256.54 183.515 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Resistance" ""
-			(at 256.54 183.515 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Tolerance" ""
-			(at 256.54 183.515 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Part Type" "RES"
-			(at 256.54 183.515 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Power Rating" "1%"
-			(at 257.81 186.055 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Status" "XIAO"
-			(at 256.54 183.515 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Temperature" "-55°C to 125°C"
-			(at 256.54 183.515 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 256.54 183.515 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 256.54 183.515 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -33421,7 +30479,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Capacitor"
 			(at 198.755 180.34 0)
 			(effects
 				(font
@@ -33430,7 +30488,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Dielectric" "X5R"
 			(at 198.755 180.34 0)
 			(effects
 				(font
@@ -33439,84 +30497,14 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CC0402MRX5R6BB106"
-			(at 198.755 180.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SKU" "302010519"
-			(at 198.755 180.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Dielectric" ""
-			(at 198.755 180.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Type" "Ceramic"
-			(at 198.755 180.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Voltage Rating" "10V,X5R"
+		(property "Voltage Rating" "10V"
 			(at 200.66 182.2451 0)
 			(effects
 				(font
 					(size 1 1)
 				)
+				(hide yes)
 				(justify left)
-			)
-		)
-		(property "Status" "ST"
-			(at 198.755 180.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Temperature" "-55°C to 85°C"
-			(at 198.755 180.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 198.755 180.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 198.755 180.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -34394,7 +31382,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "0.1uF, 10V, X5R"
+		(property "Value" "100nF"
 			(at 52.07 167.64 90)
 			(effects
 				(font
@@ -34421,7 +31409,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Capacitor (Semiconductor SIM Model)"
+		(property "Description" "Capacitor"
 			(at 57.15 157.48 0)
 			(effects
 				(font
@@ -34430,38 +31418,8 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CL05B104KO5NNNC"
-			(at 52.324 154.432 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MYPN" "C-104-16-X7R-0402"
-			(at 52.324 154.432 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C76934"
-			(at 56.896 180.086 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CODE_IPC" ""
-			(at 57.15 157.48 0)
+		(property "Voltage Rating" "10V"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -34469,124 +31427,8 @@
 				(hide yes)
 			)
 		)
-		(property "CODE_JEDEC" ""
-			(at 57.15 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "CODE_JEITA" ""
-			(at 57.15 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Field8" ""
-			(at 57.15 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "HIGH-RELIABILITY" ""
-			(at 57.15 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PARTNUMBER" ""
-			(at 57.15 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Vendor" ""
-			(at 57.15 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LATESTREVISIONDATE" ""
-			(at 57.15 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LATESTREVISIONNOTE" ""
-			(at 57.15 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PACKAGEREFERENCE" ""
-			(at 57.15 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PACKAGEVERSION" ""
-			(at 57.15 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PUBLISHED" ""
-			(at 57.15 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PUBLISHER" ""
-			(at 57.15 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 57.15 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 57.15 157.48 0)
+		(property "Dielectric" "X5R"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -35017,7 +31859,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "SMD CAP Ceramic 1uF-10V-20%-X5R;0201"
+		(property "Description" "Capacitor"
 			(at 109.22 254 0)
 			(effects
 				(font
@@ -35026,7 +31868,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "muRata"
+		(property "Dielectric" "X5R"
 			(at 109.22 254 0)
 			(effects
 				(font
@@ -35035,84 +31877,14 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "GRM033R61A105ME44D"
-			(at 109.22 254 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SKU" "302010730"
-			(at 109.22 254 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Dielectric" ""
-			(at 109.22 254 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Type" "Ceramic"
-			(at 109.22 254 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Voltage Rating" "10V,X5R"
+		(property "Voltage Rating" "10V"
 			(at 111.76 256.5399 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 				(justify left)
-			)
-		)
-		(property "Status" "XIAO RP2350"
-			(at 109.22 254 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Temperature" "-55°C to 85°C"
-			(at 109.22 254 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 109.22 254 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 109.22 254 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -35148,7 +31920,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "5.1k, 1%"
+		(property "Value" "5.1k"
 			(at 97.282 124.206 0)
 			(effects
 				(font
@@ -35184,109 +31956,8 @@
 				(hide yes)
 			)
 		)
-		(property "MYPN" "R-512-1P-1_16W-0402"
-			(at 95.758 116.332 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MPN" "ANY"
-			(at 95.758 116.332 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C25905"
-			(at 97.282 141.986 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CODE_IPC" ""
-			(at 93.98 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "CODE_JEDEC" ""
-			(at 93.98 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "CODE_JEITA" ""
-			(at 93.98 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Field8" ""
-			(at 93.98 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "HIGH-RELIABILITY" ""
-			(at 93.98 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PARTNUMBER" ""
-			(at 93.98 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Vendor" ""
-			(at 93.98 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 93.98 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 93.98 124.46 0)
+		(property "Tolerance" "1%"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -35419,7 +32090,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Capacitor"
 			(at 189.865 180.34 0)
 			(effects
 				(font
@@ -35428,7 +32099,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Dielectric" "X5R"
 			(at 189.865 180.34 0)
 			(effects
 				(font
@@ -35437,84 +32108,14 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CC0201KRX5R6BB104"
-			(at 189.865 180.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SKU" "302010271"
-			(at 189.865 180.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Dielectric" ""
-			(at 189.865 180.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Type" "Ceramic"
-			(at 189.865 180.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Voltage Rating" "10V,X5R"
+		(property "Voltage Rating" "10V"
 			(at 191.135 182.245 0)
 			(effects
 				(font
 					(size 1 1)
 				)
+				(hide yes)
 				(justify left)
-			)
-		)
-		(property "Status" "ODYSSEY-i.MX8M"
-			(at 189.865 180.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Temperature" "-55°C to 85°C"
-			(at 189.865 180.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 189.865 180.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 189.865 180.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -35551,7 +32152,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "470K"
+		(property "Value" "470k"
 			(at 176.53 251.4599 90)
 			(effects
 				(font
@@ -35578,7 +32179,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "SMD RES 470K-1%-1/20W;0201"
+		(property "Description" "Resistor"
 			(at 175.26 251.46 0)
 			(effects
 				(font
@@ -35587,98 +32188,8 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Tolerance" "1%"
 			(at 175.26 251.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "RC0201FR-07470KL"
-			(at 175.26 251.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SKU" "301010764"
-			(at 175.26 251.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Resistance" "470K"
-			(at 175.26 251.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Tolerance" ""
-			(at 175.26 251.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Part Type" "RES"
-			(at 175.26 251.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Power Rating" "1%"
-			(at 176.53 253.9999 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Status" "XIAO RP2350"
-			(at 175.26 251.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Temperature" "-55°C to 125°C"
-			(at 175.26 251.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 175.26 251.46 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 175.26 251.46 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -35719,7 +32230,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "1.0uF, 10V, X5R"
+		(property "Value" "1uF"
 			(at 321.31 198.12 90)
 			(effects
 				(font
@@ -35746,7 +32257,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Capacitor (Semiconductor SIM Model)"
+		(property "Description" "Capacitor"
 			(at 328.93 203.2 0)
 			(effects
 				(font
@@ -35755,38 +32266,8 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CL05A105KA5NQNC"
-			(at 321.31 217.099 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MYPN" "C-105-25-X5R-0402"
-			(at 321.31 217.099 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C76935"
-			(at 328.676 225.806 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CODE_IPC" ""
-			(at 328.93 203.2 0)
+		(property "Voltage Rating" "10V"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -35794,70 +32275,8 @@
 				(hide yes)
 			)
 		)
-		(property "CODE_JEDEC" ""
-			(at 328.93 203.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "CODE_JEITA" ""
-			(at 328.93 203.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Field8" ""
-			(at 328.93 203.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "HIGH-RELIABILITY" ""
-			(at 328.93 203.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PARTNUMBER" ""
-			(at 328.93 203.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Vendor" ""
-			(at 328.93 203.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 328.93 203.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 328.93 203.2 0)
+		(property "Dielectric" "X5R"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -35875,81 +32294,6 @@
 			(project "dabao_v1"
 				(path "/30b97054-956f-4926-8f71-e9554821c3b2"
 					(reference "C2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "LED:WS2812B-2020")
-		(at 92.71 62.23 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "e3c6e664-bfae-420d-9766-7c8157edfb15")
-		(property "Reference" "D1"
-			(at 96.774 54.61 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "WS2812B-1010"
-			(at 92.202 78.232 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "xiao:1010 RGB WS2812B"
-			(at 93.98 69.85 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 95.25 71.755 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
-			(at 92.71 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "59749a7e-d7c0-48c8-90e6-3abf008300a5")
-		)
-		(pin "2"
-			(uuid "2a143a2d-273c-4204-995c-f22b8ccc03c2")
-		)
-		(pin "3"
-			(uuid "375b58bd-d75b-4158-b35c-5da75e50e0e2")
-		)
-		(pin "4"
-			(uuid "d798bdae-46ee-49de-8bc2-370eb8bad2df")
-		)
-		(instances
-			(project "dabao_v3c"
-				(path "/30b97054-956f-4926-8f71-e9554821c3b2"
-					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -36009,109 +32353,8 @@
 				(hide yes)
 			)
 		)
-		(property "MYPN" "R-476-1P-1_16W-0402"
-			(at 66.548 210.058 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MPN" "ANY"
-			(at 66.548 210.058 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C474132"
-			(at 66.548 227.584 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CODE_IPC" ""
-			(at 64.77 207.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "CODE_JEDEC" ""
-			(at 64.77 207.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "CODE_JEITA" ""
-			(at 64.77 207.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Field8" ""
-			(at 64.77 207.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "HIGH-RELIABILITY" ""
-			(at 64.77 207.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PARTNUMBER" ""
-			(at 64.77 207.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Vendor" ""
-			(at 64.77 207.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 64.77 207.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 64.77 207.01 0)
+		(property "Tolerance" "1%"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -36217,7 +32460,7 @@
 			)
 		)
 		(property "Value" "48.000MHz"
-			(at 39.37 200.1326 0)
+			(at 39.116 213.868 0)
 			(effects
 				(font
 					(size 1.524 1.524)
@@ -36784,7 +33027,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Capacitor"
 			(at 275.59 179.07 0)
 			(effects
 				(font
@@ -36793,7 +33036,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Dielectric" "X5R"
 			(at 275.59 179.07 0)
 			(effects
 				(font
@@ -36802,84 +33045,14 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CC0201KRX5R6BB104"
-			(at 275.59 179.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SKU" "302010271"
-			(at 275.59 179.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Dielectric" ""
-			(at 275.59 179.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Type" "Ceramic"
-			(at 275.59 179.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Voltage Rating" "10V,X5R"
+		(property "Voltage Rating" "10V"
 			(at 276.86 180.975 0)
 			(effects
 				(font
 					(size 1 1)
 				)
+				(hide yes)
 				(justify left)
-			)
-		)
-		(property "Status" "ODYSSEY-i.MX8M"
-			(at 275.59 179.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Temperature" "-55°C to 85°C"
-			(at 275.59 179.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 275.59 179.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 275.59 179.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -37198,7 +33371,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "470K"
+		(property "Value" "470k"
 			(at 250.825 259.0799 90)
 			(effects
 				(font
@@ -37225,7 +33398,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "SMD RES 470K-1%-1/20W;0201"
+		(property "Description" "Resistor"
 			(at 249.555 259.08 0)
 			(effects
 				(font
@@ -37234,98 +33407,8 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Tolerance" "1%"
 			(at 249.555 259.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" "RC0201FR-07470KL"
-			(at 249.555 259.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SKU" "301010764"
-			(at 249.555 259.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Resistance" "470K"
-			(at 249.555 259.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Tolerance" ""
-			(at 249.555 259.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Part Type" "RES"
-			(at 249.555 259.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Power Rating" "1%"
-			(at 250.825 261.6199 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Status" "XIAO RP2350"
-			(at 249.555 259.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Temperature" "-55°C to 125°C"
-			(at 249.555 259.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 249.555 259.08 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 249.555 259.08 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -37393,7 +33476,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Capacitor"
 			(at 128.27 180.34 0)
 			(effects
 				(font
@@ -37402,7 +33485,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Dielectric" "X5R"
 			(at 128.27 180.34 0)
 			(effects
 				(font
@@ -37411,84 +33494,14 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "CC0402MRX5R6BB106"
-			(at 128.27 180.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "SKU" "302010519"
-			(at 128.27 180.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Dielectric" ""
-			(at 128.27 180.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Type" "Ceramic"
-			(at 128.27 180.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Voltage Rating" "10V,X5R"
+		(property "Voltage Rating" "10V"
 			(at 130.175 182.2451 0)
 			(effects
 				(font
 					(size 1 1)
 				)
+				(hide yes)
 				(justify left)
-			)
-		)
-		(property "Status" "ST"
-			(at 128.27 180.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Temperature" "-55°C to 85°C"
-			(at 128.27 180.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 128.27 180.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 128.27 180.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -37832,7 +33845,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "100 ohm"
+		(property "Value" "100"
 			(at 262.636 55.372 0)
 			(effects
 				(font
@@ -37868,109 +33881,8 @@
 				(hide yes)
 			)
 		)
-		(property "MYPN" "R-101-1P-1_16W-0402"
-			(at 259.842 51.308 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "MPN" "ANY"
-			(at 259.842 51.308 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C106232"
-			(at 262.636 71.628 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-				(hide yes)
-			)
-		)
-		(property "CODE_IPC" ""
-			(at 262.89 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "CODE_JEDEC" ""
-			(at 262.89 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "CODE_JEITA" ""
-			(at 262.89 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Field8" ""
-			(at 262.89 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "HIGH-RELIABILITY" ""
-			(at 262.89 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "PARTNUMBER" ""
-			(at 262.89 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Vendor" ""
-			(at 262.89 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 262.89 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 262.89 49.53 0)
+		(property "Tolerance" "1%"
+			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
