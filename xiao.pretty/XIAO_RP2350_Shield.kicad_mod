@@ -1,0 +1,128 @@
+(footprint "XIAO_RP2350_Shield"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "RF shield can for Seeed XIAO RP2350 v1.0 layout. Solder strips and tab slots taken from the loose F.Mask/Edge.Cuts features of the Seeed board. 0.15mm sheet, 1.3mm tall. Origin = XIAO module origin.")
+	(tags "shield can EMI XIAO RP2350")
+	(property "Reference" "SH1"
+		(at -1.5 -7.6 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "XIAO_RP2350_Shield"
+		(at -1.5 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at -1.5 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "XIAO RP2350 shield can"
+		(at -1.5 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_poly
+		(pts (xy -8.55 -6.3) (xy 4.7273 -6.3) (xy 4.7273 6.3) (xy -8.55 6.3) (xy -8.55 2.625) (xy -10.0195 2.625) (xy -10.0195 -2.625) (xy -8.55 -2.625))
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -1.5 -1 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(pad "1" smd oval
+		(at -4.7688 -6.226)
+		(size 3.7423 0.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad "1" smd oval
+		(at 0.0273 -6.226)
+		(size 3.4 0.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad "1" smd oval
+		(at -4.7563 6.224)
+		(size 3.7673 0.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad "1" smd oval
+		(at 0.0661 6.224)
+		(size 3.3723 0.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad "1" smd oval
+		(at 4.6523 -5.3855)
+		(size 0.5 2.171)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad "1" smd oval
+		(at 4.6523 5.3845)
+		(size 0.5 2.169)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad "1" smd oval
+		(at -9.9445 0.022)
+		(size 0.5 4.98)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad "" np_thru_hole oval
+		(at -7.5283 -6.2381)
+		(size 1.27 0.51)
+		(drill oval 1.27 0.51)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "" np_thru_hole oval
+		(at -7.5287 6.225)
+		(size 1.27 0.51)
+		(drill oval 1.27 0.51)
+		(layers "*.Cu" "*.Mask")
+	)
+	(model "${KIPRJMOD}/xiao.3dshapes/XIAO_RP2350_Shield.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

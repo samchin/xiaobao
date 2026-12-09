@@ -6007,11 +6007,11 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Seeed_libdb:Switch/311021459"
+		(symbol "xiaobao:SW_CK_KMR2"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
-			(property "Reference" "K"
+			(property "Reference" "SW"
 				(at -2.54 1.27 0)
 				(effects
 					(font
@@ -6020,7 +6020,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Value" "SKTAAAE010"
+			(property "Value" "KMR221GLFS"
 				(at 0 1.27 0)
 				(effects
 					(font
@@ -6029,7 +6029,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "Switch:SW4-SMD-2.8-2.6X1.6X0.53MM"
+			(property "Footprint" "xiao:SW_CK_KMR2_GND"
 				(at 0 0 0)
 				(effects
 					(font
@@ -6038,7 +6038,7 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/eb3a5c01ea6874bf1e10f6be18b5088f.pdf"
 				(at 0 0 0)
 				(effects
 					(font
@@ -6047,7 +6047,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "SMD Top Button 163gf:4P-2.6*1.6*0.53mm"
+			(property "Description" "SMD Top Button 200gf:4P+GND-4.2*2.8*1.9mm"
 				(at 0 0 0)
 				(effects
 					(font
@@ -6056,7 +6056,7 @@
 					(hide yes)
 				)
 			)
-			(property "Manufacturer" "ALPSALPINE"
+			(property "Manufacturer" "C&K"
 				(at 0 0 0)
 				(effects
 					(font
@@ -6065,7 +6065,7 @@
 					(hide yes)
 				)
 			)
-			(property "MPN" "SKTAAAE010"
+			(property "MPN" "KMR221GLFS"
 				(at 0 0 0)
 				(effects
 					(font
@@ -6074,7 +6074,7 @@
 					(hide yes)
 				)
 			)
-			(property "SKU" "311021459"
+			(property "SKU" ""
 				(at 0 0 0)
 				(effects
 					(font
@@ -6109,7 +6109,7 @@
 					(hide yes)
 				)
 			)
-			(property "Temperature" "-30°C to 85°C"
+			(property "Temperature" "-40°C to 85°C"
 				(at 0 0 0)
 				(effects
 					(font
@@ -6118,7 +6118,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_fp_filters" "Switch:SW4-SMD-2.8-2.6X1.6X0.53MM"
+			(property "ki_fp_filters" "xiao:SW_CK_KMR2_GND"
 				(at 0 0 0)
 				(effects
 					(font
@@ -6127,7 +6127,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "Switch/311021459_1_0"
+			(symbol "SW_CK_KMR2_1_0"
 				(polyline
 					(pts
 						(xy -1.27 0.635) (xy 0 0.635)
@@ -6229,24 +6229,6 @@
 					)
 				)
 				(pin passive line
-					(at -3.81 -1.27 0)
-					(length 2.54)
-					(name "A1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-				(pin passive line
 					(at 3.81 0 180)
 					(length 2.54)
 					(name "B0"
@@ -6256,25 +6238,7 @@
 							)
 						)
 					)
-					(number "3"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 -1.27 180)
-					(length 2.54)
-					(name "B1"
-						(effects
-							(font
-								(size 0 0)
-							)
-						)
-					)
-					(number "4"
+					(number "2"
 						(effects
 							(font
 								(size 0 0)
@@ -24185,7 +24149,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Seeed_libdb:Switch/311021459")
+		(lib_id "xiaobao:SW_CK_KMR2")
 		(at 254 50.8 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -24201,7 +24165,7 @@
 				)
 			)
 		)
-		(property "Value" "SKTAAAE010"
+		(property "Value" "KMR221GLFS"
 			(at 254.254 54.61 0)
 			(effects
 				(font
@@ -24209,7 +24173,7 @@
 				)
 			)
 		)
-		(property "Footprint" "xiao:SW4-SMD-2.8-2.6X1.6X0.53MM"
+		(property "Footprint" "xiao:SW_CK_KMR2_GND"
 			(at 254 50.8 0)
 			(effects
 				(font
@@ -24218,7 +24182,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/eb3a5c01ea6874bf1e10f6be18b5088f.pdf"
 			(at 254 50.8 0)
 			(effects
 				(font
@@ -24227,7 +24191,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "SMD Top Button 163gf:4P-2.6*1.6*0.53mm"
+		(property "Description" "SMD Top Button 200gf:4P+GND-4.2*2.8*1.9mm"
 			(at 254 50.8 0)
 			(effects
 				(font
@@ -24236,7 +24200,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "ALPSALPINE"
+		(property "Manufacturer" "C&K"
 			(at 254 50.8 0)
 			(effects
 				(font
@@ -24245,7 +24209,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "SKTAAAE010"
+		(property "MPN" "KMR221GLFS"
 			(at 254 50.8 0)
 			(effects
 				(font
@@ -24254,7 +24218,16 @@
 				(hide yes)
 			)
 		)
-		(property "SKU" "311021459"
+		(property "LCSC" "C72443"
+			(at 254 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SKU" ""
 			(at 254 50.8 0)
 			(effects
 				(font
@@ -24289,7 +24262,7 @@
 				(hide yes)
 			)
 		)
-		(property "Temperature" "-30°C to 85°C"
+		(property "Temperature" "-40°C to 85°C"
 			(at 254 50.8 0)
 			(effects
 				(font
@@ -24319,14 +24292,8 @@
 		(pin "1"
 			(uuid "83bb028d-f037-4a51-9806-5f2ae6f16d29")
 		)
-		(pin "3"
-			(uuid "0eb453e5-8619-4a25-b59f-e23acd0c551d")
-		)
-		(pin "4"
-			(uuid "340c9799-a0a4-4e04-b16a-80fb23ba7917")
-		)
 		(pin "2"
-			(uuid "bd802321-c018-4185-beed-90724c692c13")
+			(uuid "0eb453e5-8619-4a25-b59f-e23acd0c551d")
 		)
 		(instances
 			(project "dabao_v3c"
@@ -31001,7 +30968,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Seeed_libdb:Switch/311021459")
+		(lib_id "xiaobao:SW_CK_KMR2")
 		(at 262.89 93.98 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -31017,7 +30984,7 @@
 				)
 			)
 		)
-		(property "Value" "SKTAAAE010"
+		(property "Value" "KMR221GLFS"
 			(at 263.144 97.79 0)
 			(effects
 				(font
@@ -31025,7 +30992,7 @@
 				)
 			)
 		)
-		(property "Footprint" "xiao:SW4-SMD-2.8-2.6X1.6X0.53MM"
+		(property "Footprint" "xiao:SW_CK_KMR2_GND"
 			(at 262.89 93.98 0)
 			(effects
 				(font
@@ -31034,7 +31001,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/eb3a5c01ea6874bf1e10f6be18b5088f.pdf"
 			(at 262.89 93.98 0)
 			(effects
 				(font
@@ -31043,7 +31010,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "SMD Top Button 163gf:4P-2.6*1.6*0.53mm"
+		(property "Description" "SMD Top Button 200gf:4P+GND-4.2*2.8*1.9mm"
 			(at 262.89 93.98 0)
 			(effects
 				(font
@@ -31052,7 +31019,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "ALPSALPINE"
+		(property "Manufacturer" "C&K"
 			(at 262.89 93.98 0)
 			(effects
 				(font
@@ -31061,7 +31028,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "SKTAAAE010"
+		(property "MPN" "KMR221GLFS"
 			(at 262.89 93.98 0)
 			(effects
 				(font
@@ -31070,7 +31037,16 @@
 				(hide yes)
 			)
 		)
-		(property "SKU" "311021459"
+		(property "LCSC" "C72443"
+			(at 262.89 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "SKU" ""
 			(at 262.89 93.98 0)
 			(effects
 				(font
@@ -31105,7 +31081,7 @@
 				(hide yes)
 			)
 		)
-		(property "Temperature" "-30°C to 85°C"
+		(property "Temperature" "-40°C to 85°C"
 			(at 262.89 93.98 0)
 			(effects
 				(font
@@ -31135,14 +31111,8 @@
 		(pin "1"
 			(uuid "8eee4c0f-4902-4ba3-bdb7-0711200d2e8d")
 		)
-		(pin "3"
-			(uuid "805fa489-5973-4c53-9441-caff97129143")
-		)
-		(pin "4"
-			(uuid "797dfdfb-6876-4dc1-a370-1ac3a8ac4aaa")
-		)
 		(pin "2"
-			(uuid "3b86e577-e7fb-47b3-b5ba-f300a88a0ab6")
+			(uuid "805fa489-5973-4c53-9441-caff97129143")
 		)
 		(instances
 			(project "dabao_v3c"

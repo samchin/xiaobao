@@ -1,0 +1,149 @@
+(footprint "XIAO_ESP32C3_Shield"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "RF shield can, Seeed XIAO ESP32-C3 v1.3 layout. Solder strips and tab slots taken from the loose F.Mask/Edge.Cuts features of the Seeed board. Height 1.3mm assumed (not given by Seeed). Origin = XIAO module origin (board centre), +X toward USB-C.")
+	(tags "shield can EMI XIAO ESP32C3")
+	(property "Reference" "SH1"
+		(at -1.5 -7.077 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "XIAO_ESP32C3_Shield"
+		(at -1.5 0 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at -1.5 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" "XIAO ESP32-C3 style shield can"
+		(at -1.5 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_rect
+		(start -7.0485 -6.477)
+		(end 3.7465 6.477)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -1.5 -1 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(pad "1" smd oval
+		(at -6.858 -1.27)
+		(size 0.381 1.905)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad "1" smd oval
+		(at 3.556 4.6355)
+		(size 0.381 3.556)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad "1" smd oval
+		(at -5.7785 -6.2865)
+		(size 2.413 0.381)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad "1" smd oval
+		(at -5.842 6.2865)
+		(size 2.286 0.381)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad "1" smd oval
+		(at -2.413 6.2865)
+		(size 2.032 0.381)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad "1" smd oval
+		(at -6.858 2.9845)
+		(size 0.381 4.318)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad "1" smd oval
+		(at 1.905 -6.2865)
+		(size 3.556 0.381)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad "1" smd oval
+		(at -2.3495 -6.2865)
+		(size 2.667 0.381)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad "1" smd oval
+		(at 2.413 6.2865)
+		(size 2.286 0.381)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad "1" smd oval
+		(at 3.556 -5.2705)
+		(size 0.381 2.286)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad "1" smd oval
+		(at -6.858 -4.826)
+		(size 0.381 3.175)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+	)
+	(pad "" np_thru_hole oval
+		(at -5.3975 6.223)
+		(size 1.27 0.508)
+		(drill oval 1.27 0.508)
+		(layers "*.Cu" "*.Mask")
+	)
+	(pad "" np_thru_hole oval
+		(at -5.3975 -6.223)
+		(size 1.27 0.508)
+		(drill oval 1.27 0.508)
+		(layers "*.Cu" "*.Mask")
+	)
+	(model "${KIPRJMOD}/xiao.3dshapes/XIAO_ESP32C3_Shield.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
